@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI虚拟团队交付"
+  short_description: "按风险、质量和Token预算部署可复用的多窗口AI研发团队"
+  default_prompt: "Use $orchestrating-ai-delivery to deploy a token-efficient AI delivery team for this project."
